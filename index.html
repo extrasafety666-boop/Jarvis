@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jarvis">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Jarvis</title>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<div id="app">
+  <section id="listScreen" class="screen">
+    <header class="top"><h1>Jarvis</h1><button class="ib" id="btnSearch" data-ic="search" aria-label="Search"></button><button class="ib" id="btnListMenu" data-ic="more" aria-label="Menu"></button></header>
+    <div id="searchBar" hidden><input id="searchIn" placeholder="Search chats…" autocomplete="off"></div>
+    <div id="list"></div>
+    <button id="fab" data-ic="chat" aria-label="Nayi chat"></button>
+  </section>
+  <section id="chatScreen" class="screen">
+    <header class="chead"><button class="ib" id="back" data-ic="back" aria-label="Back"></button><div class="avatar" id="cav">H</div><div class="who" id="who"><div class="nm" id="cname">Heena</div><div class="st" id="cstatus"></div></div><button class="ib" id="btnChatMenu" data-ic="more" aria-label="Menu"></button></header>
+    <div id="msgs"></div>
+    <div id="banner" hidden></div>
+    <div id="bar"><div class="field"><button id="emoBtn" data-ic="emoji" aria-label="Emoji"></button><textarea id="input" rows="1" placeholder="Message" autocomplete="off"></textarea></div><button id="send" class="idle" data-ic="send" aria-label="Send"></button></div>
+    <div id="emo" hidden></div>
+  </section>
+  <div id="ov" hidden></div>
+  <div id="toast"></div>
+  <input type="file" id="fileIn" accept=".json,application/json,text/plain" hidden>
+</div>
+<script src="j1.js?v=2"></script>
+<script src="j2.js?v=2"></script>
+<script src="j3.js?v=2"></script>
+<script src="j4.js?v=2"></script>
+<script src="j5.js?v=2"></script>
+<script src="j6.js?v=2"></script>
+</body>
+</html>
